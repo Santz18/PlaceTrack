@@ -1,0 +1,22 @@
+# Python
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database / environment
+*.db
+.env
+.env.local
+instance/
+
+# React / Node
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+
+# macOS
+.DS_Store/.DS_Store
